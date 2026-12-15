@@ -246,7 +246,7 @@ These are possible future features, not claims about the current live implementa
 
 ---
 
-## 📌 Project Details
+## 📌   Project Details
 
 - **Project:** CoreX Arena & Academy
 - **Live website:** [corex-623.pages.dev](https://corex-623.pages.dev/)
